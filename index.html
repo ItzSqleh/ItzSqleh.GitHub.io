@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-pRoEhZJrAjbB2LSy9Tx7aeT53u5lJSEeAFClPHWFmWw='; style-src 'sha256-05crxIRHIp7kQaKtn6Gxi6qZXFfREAGl0l0KynY+NXQ=' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; media-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'; object-src 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-dCLJS2u93yJzxz44j4chHyStK+N/h//o8geh8+szC6g='; style-src 'sha256-qhZLIUCKG//aqAo5OedRbhZR5kqrmCxuRemfSuMGKeA=' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; media-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'; object-src 'none'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#F6F7FB" media="(prefers-color-scheme: light)">
@@ -12,13 +12,13 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="Saleham | محمدصالح نصرآبادی">
 <meta property="og:description" content="Python Developer And Content Creator — توسعه‌دهنده پایتون و تولیدکننده محتوا">
-<meta property="og:image" content="https://saleham.ir/Assets/img/profile-img.png">
+<meta property="og:image" content="https://saleham.ir/Assets/img/Saleh-Profile.png">
 <meta property="og:url" content="https://saleham.ir">
 <meta name="twitter:card" content="summary">
 <link rel="canonical" href="https://saleham.ir">
 <title>Saleham | محمدصالح نصرآبادی</title>
 <script type="application/ld+json">
-{"@context":"https://schema.org/","@type":"Person","name":"Mohammad Saleh Nasrabadi","alternateName":["Saleh","صالح","محمد صالح نصرآبادی"],"url":"https://saleham.ir","image":"https://saleham.ir/Assets/img/profile-img.png","jobTitle":"Python Developer","alumniOf":{"@type":"HighSchool","name":"Amirkabir Technical And Vocational School"},"knowsLanguage":["fa","en","ar","es"],"sameAs":["https://github.com/ItzSqleh","https://www.linkedin.com/in/Sqleh","https://t.me/ItzSqleh","https://www.youtube.com/@SalehMc1","https://instagram.com/ItzSqleh","https://twitter.com/ItzSqleh","https://stackoverflow.com/users/27679194/Saleh"]}
+{"@context":"https://schema.org/","@type":"Person","name":"Mohammad Saleh Nasrabadi","alternateName":["Saleh","صالح","محمد صالح نصرآبادی"],"url":"https://saleham.ir","image":"https://saleham.ir/Assets/img/Saleh-Profile.png","jobTitle":"Python Developer","alumniOf":{"@type":"HighSchool","name":"Amirkabir Technical And Vocational School"},"knowsLanguage":["fa","en","ar","es"],"sameAs":["https://github.com/ItzSqleh","https://www.linkedin.com/in/Sqleh","https://t.me/ItzSqleh","https://www.youtube.com/@SalehMc1","https://instagram.com/ItzSqleh","https://twitter.com/ItzSqleh","https://stackoverflow.com/users/27679194/Saleh"]}
 </script>
 <link rel="icon" type="image/png" href="Assets/img/favicon.png">
 <link rel="apple-touch-icon" href="Assets/img/favicon.png">
@@ -184,7 +184,7 @@ dialog[open]{animation:dz .3s cubic-bezier(.2,.7,.2,1)}
 .fm .cta{margin-top:0;gap:.75rem}
 .fm .cta .btn{padding-inline:1.1rem}
 #fs{grid-column:1/-1;min-height:1.5em;font-size:.9rem}
-#fs.er{color:#DC2626}
+#fs.er{color:#DC2626;text-transform:capitalize}
 footer{border-top:1px solid var(--line);padding-block:2.5rem calc(5.5rem + env(safe-area-inset-bottom,0px))}
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:1rem}
 .fb{display:flex;align-items:center;gap:.6rem}.fb img{width:26px;height:26px;object-fit:contain}
@@ -237,6 +237,45 @@ nav a[aria-current=true]{color:var(--ink);text-decoration:underline;text-decorat
 .mu .pp{display:grid;place-items:center}
 .mu .pp svg{width:20px;height:20px}
 .mu .i-pause{display:none}.mu.on .i-pause{display:block}.mu.on .i-play{display:none}
+
+.lg{display:block;flex:none;width:40px;height:40px;object-fit:contain;padding:5px;border-radius:12px;background:var(--chip);border:1px solid var(--line)}
+.lg[hidden]{display:none}
+.org{display:flex;align-items:center;flex-wrap:wrap;gap:.35rem .75rem}
+.inst{display:flex;align-items:center;gap:.7rem;margin-top:.3rem}
+.inst .lg{width:34px;height:34px;padding:4px;border-radius:10px}
+.sk{gap:1.25rem}
+.sc{position:relative;overflow:hidden;display:flex;flex-direction:column;align-items:flex-start;border:1px solid var(--line);border-radius:16px;padding:1.25rem;background:color-mix(in srgb,var(--chip) 70%,transparent);transition:border-color .3s,box-shadow .3s,transform .2s ease-out,opacity .6s}
+.sc>*{position:relative}
+.sc::before{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:0;transition:opacity .3s;background:radial-gradient(280px circle at var(--cx,50%) var(--cy,0%),color-mix(in srgb,var(--acc) 18%,transparent),transparent 70%)}
+.sc:not(.rv){transform:perspective(900px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg))}
+.sc:not(.rv):hover{border-color:var(--acc);box-shadow:0 18px 40px -22px rgba(var(--st),.55)}
+@media(hover:hover){.sc:hover::before{opacity:1}}
+.sc .chips{margin-top:.9rem}
+.sc .chips li{border:1px solid transparent;cursor:default;transition:background .2s,color .2s,transform .2s,border-color .2s}
+.sc:hover .chips li{border-color:var(--line)}
+.sc .chips li:hover{transform:translateY(-2px) scale(1.05);border-color:var(--acc)}
+.ic{display:grid;place-items:center;width:2.6rem;height:2.6rem;margin-bottom:.9rem;border-radius:12px;color:var(--on);background:linear-gradient(135deg,var(--acc),var(--vio) 60%,var(--acc2));box-shadow:0 8px 20px -8px rgba(var(--st),.6);transition:transform .35s cubic-bezier(.3,.8,.3,1)}
+.ic svg{width:22px;height:22px}
+.sc:hover .ic{transform:rotate(-8deg) scale(1.1)}
+.sv{counter-reset:s}
+.sv>.sc{counter-increment:s}
+.sv>.sc::after{content:counter(s,decimal-leading-zero);position:absolute;top:1rem;inset-inline-end:1.1rem;font-weight:800;font-size:1.6rem;line-height:1;color:var(--line);transition:color .3s}
+html[lang=fa] .sv>.sc::after{content:"۰" counter(s,persian)}
+.sv>.sc:hover::after{color:var(--acc)}
+.sv .sc p{flex:1}
+.go{display:inline-flex;align-items:center;gap:.45rem;margin-top:auto;padding-top:1.1rem;font-size:.9rem;font-weight:600;color:var(--acc);text-decoration:none}
+.go svg{width:16px;height:16px;transition:transform .25s}
+.go:hover svg{transform:translateX(4px)}
+[dir=rtl] .go svg{transform:scaleX(-1)}
+[dir=rtl] .go:hover svg{transform:scaleX(-1) translateX(4px)}
+.flt{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.5rem}
+.flt button{min-height:2.25rem;padding:.3rem .95rem;border:1px solid var(--line);border-radius:999px;background:var(--chip);color:var(--mute);font:600 .88rem "Manrope","Vazirmatn",sans-serif;cursor:pointer;transition:background .25s,color .25s,border-color .25s}
+.flt button:hover{border-color:var(--acc);color:var(--acc)}
+.flt button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.sc.off{display:none}
+.sc.pop{animation:pp .45s cubic-bezier(.2,.7,.2,1) both}
+@keyframes pp{from{opacity:0;transform:scale(.94)}}
+@media(prefers-reduced-motion:reduce){.sc.pop{animation:none}.sc:not(.rv){transform:none}.ic,.go svg{transition:none}}
 @media(min-width:1500px){.wrap{max-width:1240px}}
 @media(min-width:2000px){html{font-size:112.5%}.wrap{max-width:1440px}}
 @media(max-width:1280px){nav ul{gap:.85rem}}
@@ -334,15 +373,15 @@ dialog{width:96vw;border-radius:14px}}
 </div>
 </div>
 <figure class="hf" id="hf">
-<div class="fr" id="fr"><img id="himg" src="Assets/img/hero-bg.png" alt="Mohammad Saleh Nasrabadi" width="800" height="1000" fetchpriority="high" decoding="async"></div>
+<div class="fr" id="fr"><img id="himg" src="Assets/img/Saleh-Image.png" alt="Mohammad Saleh Nasrabadi" width="800" height="1000" fetchpriority="high" decoding="async"></div>
 <span class="fl a" aria-hidden="true">Python</span><span class="fl b" aria-hidden="true">Premiere Pro</span><span class="fl c" aria-hidden="true">SEO</span>
 </figure>
 </div>
 </section>
 
 <div class="wrap"><div class="stats">
-<div class="stat"><b data-n="3" data-s="+" dir="ltr">+3</b><span><span class="e">Years Of Experience</span><span class="f">سال تجربه</span></span></div>
-<div class="stat"><b data-n="6" dir="ltr">6</b><span><span class="e">Professional Roles</span><span class="f">نقش حرفه‌ای</span></span></div>
+<div class="stat"><b data-n="3" data-s="+" dir="ltr">+3</b><span><span class="e">Years Of Experience</span><span class="f">سابقه کاری</span></span></div>
+<div class="stat"><b data-n="6" dir="ltr">6</b><span><span class="e">Professional Roles</span><span class="f">عنوان شغلی</span></span></div>
 <div class="stat"><b data-n="9" dir="ltr">9</b><span><span class="e">Certificates</span><span class="f">مدارک</span></span></div>
 <div class="stat"><b data-n="19.92" data-d="2" dir="ltr">19.92</b><span><span class="e">Diploma GPA</span><span class="f">معدل دیپلم</span></span></div>
 </div></div>
@@ -351,9 +390,9 @@ dialog{width:96vw;border-radius:14px}}
 <section class="s" id="about"><div class="wrap g">
 <h2><span class="e">About</span><span class="f">درباره من</span></h2>
 <div class="about">
-<img src="Assets/img/profile-img.png" alt="Mohammad Saleh Nasrabadi" width="104" height="104" loading="lazy">
-<div><p><span class="e">Python Developer With Over Three Years Of Experience Building Applications, AI Automation Tools, Interfaces, And Video And Written Content. I Enjoy Machine Learning, Algorithms, And Creative Problem Solving, And I Work Best In Teams Where I Can Carry Several Responsibilities In Parallel.</span><span class="f">برنامه‌نویس پایتون با بیش از سه سال تجربه در طراحی و پیاده‌سازی برنامه‌ها، سیستم‌های اتوماسیون مبتنی بر هوش مصنوعی، رابط کاربری، تدوین ویدیو و تولید محتوای متنی و بصری. به یادگیری ماشین، الگوریتم‌ها و حل خلاقانهٔ مسائل علاقه دارم و در کار تیمی از داشتن چند مسئولیت موازی لذت می‌برم.</span></p>
-<p class="learn"><span class="e">Currently Deepening: Data Cleaning, Statistical Modeling, Machine Learning, And Feature Engineering.</span><span class="f">در حال یادگیری: پاک‌سازی داده، مدل‌سازی آماری، یادگیری ماشین و مهندسی فیچر‌ها.</span></p></div>
+<img src="Assets/img/Saleh-Profile.png" alt="Mohammad Saleh Nasrabadi" width="104" height="104" loading="lazy">
+<div><p><span class="e">Python Developer With Over Three Years Of Experience Building Applications, AI Automation Tools, Interfaces, And Video And Written Content. I Enjoy Machine Learning, Algorithms, And Creative Problem Solving, And I Work Best In Teams Where I Can Carry Several Responsibilities In Parallel.</span><span class="f">برنامه‌نویس پایتون با بیش از سه سال تجربه در طراحی و پیاده‌سازی برنامه‌ها، سیستم‌های اتوماسیون مبتنی بر هوش مصنوعی، رابط کاربری، تدوین ویدیو و تولید محتوای متنی و بصری. به یادگیری ماشین، الگوریتم‌ها و حل خلاقانه مسائل علاقه دارم و در کار تیمی از داشتن چند مسئولیت موازی لذت می‌برم.</span></p>
+<p class="learn"><span class="e">Currently Deepening: Data Cleaning, Statistical Modeling, Machine Learning, And Feature Engineering.</span><span class="f">در حال عمیق شدن در: پاک‌سازی داده، مدل‌سازی آماری، یادگیری ماشین و مهندسی فیچر‌ها.</span></p></div>
 </div>
 </div></section>
 
@@ -361,11 +400,11 @@ dialog{width:96vw;border-radius:14px}}
 <h2><span class="e">Skills</span><span class="f">مهارت‌ها</span></h2>
 <div class="sk">
 <div><h3><span class="e">Programming</span><span class="f">برنامه‌نویسی</span></h3><ul class="chips"><li>Python</li><li>C#</li><li>JavaScript</li><li>C</li><li>C++</li><li>PHP</li></ul></div>
-<div><h3><span class="e">Web And Data</span><span class="f">وب و داده</span></h3><ul class="chips"><li>HTML</li><li>CSS</li><li>WordPress</li><li>SQL</li><li>OOP</li><li>Pandas</li><li>Scikit-Learn</li></ul></div>
-<div><h3><span class="e">Design And Video</span><span class="f">طراحی و تدوین</span></h3><ul class="chips"><li>Premiere Pro</li><li>After Effects</li><li>Photoshop</li><li>Figma</li><li>Color Grading</li></ul></div>
-<div><h3><span class="e">Digital Marketing</span><span class="f">دیجیتال مارکتینگ</span></h3><ul class="chips"><li>UI/UX Writing</li><li>SEO</li><li>Keyword Research</li><li>Competitor Analysis</li><li>Content Strategy</li></ul></div>
+<div><h3><span class="e">Web And Data</span><span class="f">وب و داده</span></h3><ul class="chips"><li>Scikit-Learn</li><li>SQL</li><li>Pandas</li><li>OOP</li><li>WordPress</li><li>HTML</li><li>CSS</li></ul></div>
+<div><h3><span class="e">Design And Video</span><span class="f">طراحی و تدوین</span></h3><ul class="chips"><li>Premiere Pro</li><li>After Effects</li><li>Photoshop</li><li>Color Grading</li><li>Figma</li></ul></div>
+<div><h3><span class="e">Digital Marketing</span><span class="f">دیجیتال مارکتینگ</span></h3><ul class="chips"><li>UI/UX Writing</li><li>SEO</li><li>Keyword Research</li><li>Content Strategy</li><li>Competitor Analysis</li></ul></div>
 <div><h3><span class="e">Soft Skills</span><span class="f">مهارت‌های نرم</span></h3><ul class="chips"><li><span class="e">Teamwork</span><span class="f">کار تیمی</span></li><li><span class="e">Communication</span><span class="f">ارتباط مؤثر</span></li><li><span class="e">Crisis Management</span><span class="f">مدیریت بحران</span></li><li><span class="e">Adaptability</span><span class="f">انعطاف‌پذیری</span></li></ul></div>
-<div><h3><span class="e">Languages</span><span class="f">زبان‌ها</span></h3><ul class="chips"><li><span class="e">Persian</span><span class="f">فارسی</span></li><li><span class="e">English</span><span class="f">انگلیسی</span></li><li><span class="e">Arabic</span><span class="f">عربی</span></li><li><span class="e">Spanish</span><span class="f">اسپانیایی</span></li></ul></div>
+<div><h3><span class="e">Languages</span><span class="f">زبان‌ها</span></h3><ul class="chips"><li><span class="e">English</span><span class="f">انگلیسی</span></li><li><span class="e">Spanish</span><span class="f">اسپانیایی</span></li><li><span class="e">Persian</span><span class="f">فارسی</span></li><li><span class="e">Arabic</span><span class="f">عربی</span></li></ul></div>
 </div>
 </div></section>
 
@@ -383,7 +422,7 @@ dialog{width:96vw;border-radius:14px}}
 <div>
 <a class="row" href="https://github.com/ItzSqleh/CanGrow2-Nevis" target="_blank" rel="noopener noreferrer"><img src="Assets/img/Nevis.png" alt="" loading="lazy"><div><h3>Nevis</h3><p class="mute sm"><span class="e">AI-Powered Career Insights For Professionals And Job Seekers.</span><span class="f">بینش‌های شغلی مبتنی بر هوش مصنوعی برای متخصصان و کارجویان.</span></p></div></a>
 <a class="row" href="https://github.com/ItzSqleh/Taskino" target="_blank" rel="noopener noreferrer"><img src="Assets/img/Taskino.png" alt="" loading="lazy"><div><h3>Taskino</h3><p class="mute sm"><span class="e">Project And Task Management For Teams And Individuals.</span><span class="f">مدیریت پروژه و وظایف برای تیم‌ها و افراد.</span></p></div></a>
-<a class="row" href="https://github.com/hamednazeri/Gamak" target="_blank" rel="noopener noreferrer"><img src="Assets/img/Gamak.png" alt="" loading="lazy"><div><h3>Gamak</h3><p class="mute sm"><span class="e">A Personal Development Tool For Personal And Professional Skills.</span><span class="f">ابزار توسعه فردی برای تقویت مهارت‌های شخصی و حرفه‌ای.</span></p></div></a>
+<a class="row" href="https://github.com/hamednazeri/Gamak" target="_blank" rel="noopener noreferrer"><img src="Assets/img/Gamak.png" alt="" loading="lazy"><div><h3>Gamak</h3><p class="mute sm"><span class="e">A Personal Development Tool For Personal And Professional Skills.</span><span class="f">ابزار توسعه فردی برای تقویت مهارت‌های شخصی.</span></p></div></a>
 </div>
 </div></section>
 
@@ -392,14 +431,14 @@ dialog{width:96vw;border-radius:14px}}
 <div>
 
 <div class="co">
-<h3><a href="https://www.partsoftware.com/" target="_blank" rel="noopener noreferrer">Part Software Group</a></h3>
+<h3 class="org"><img class="lg" src="Assets/img/Part-Logo.png" alt="" width="40" height="40" loading="lazy" decoding="async"><a href="https://www.partsoftware.com/" target="_blank" rel="noopener noreferrer">Part Software Group</a></h3>
 <p class="mute sm"><span class="e">Mashhad, Razavi Khorasan, Iran · 1 Yr In Total</span><span class="f">مشهد، خراسان رضوی · مجموعاً ۱ سال</span></p>
 <ul class="tl">
 <li><div class="d"><span class="e">Jan 2026 – Jun 2026 · 6 Mos</span><span class="f">دی ۱۴۰۴ – خرداد ۱۴۰۵</span></div><div>
 <h3><span class="e">SEO Content Writer</span><span class="f">نویسندهٔ محتوا</span></h3>
 <ul class="badges"><li class="hl"><span class="e">Contract</span><span class="f">قراردادی</span></li><li><span class="e">Remote</span><span class="f">دورکاری</span></li></ul>
 <p class="desc sm"><span class="e">Wrote SEO-Focused Blog Content Built On Target Keywords, Search Intent, Competitor Analysis And Audience Needs.</span><span class="f">تولید محتوای وبلاگ با تمرکز بر مبانی سئو، کلمات کلیدی هدف، نیت جست‌وجو، تحلیل رقبا و نیاز مخاطب.</span></p>
-<ul class="pts"><li><span class="e">Structured Informative, User-Centered Articles That Answer Real Search Queries And Match The Site's SEO Goals.</span><span class="f">نگارش مقالات ساختاریافته و کاربرمحور که به سوال‌های واقعی پاسخ می‌دهند و با اهداف سئوی سایت هم‌راستا هستند.</span></li><li><span class="e">Applied Content Research And On-Page SEO Writing Practices To Improve Relevance And Readability.</span><span class="f">استفاده از اصول نگارشی و سئو محور برای افزایش ارتباط با محتوا و خوانایی.</span></li></ul></div></li>
+<ul class="pts"><li><span class="e">Structured Informative, User-Centered Articles That Answer Real Search Queries And Match The Site's SEO Goals.</span><span class="f">نگارش مقالات ساختاریافته و کاربرمحور که به سوال‌های واقعی پاسخ می‌دهند و با اهداف سئوی سایت هم‌راستا باشند.</span></li><li><span class="e">Applied Content Research And On-Page SEO Writing Practices To Improve Relevance And Readability.</span><span class="f">استفاده از اصول نگارشی و سئو محور برای افزایش ارتباط و خوانایی.</span></li></ul></div></li>
 <li><div class="d"><span class="e">Oct 2025 – Dec 2025 · 3 Mos</span><span class="f">مهر ۱۴۰۴ – آذر ۱۴۰۴</span></div><div>
 <h3><span class="e">WordPress Web Developer</span><span class="f">توسعه‌دهندهٔ وب (وردپرس)</span></h3>
 <ul class="badges"><li class="hl"><span class="e">Contract</span><span class="f">قراردادی</span></li><li><span class="e">Remote</span><span class="f">دورکاری</span></li><li>WordPress</li><li>PHP</li></ul>
@@ -408,18 +447,18 @@ dialog{width:96vw;border-radius:14px}}
 <li><div class="d"><span class="e">Aug 2025 – Sep 2025 · 1 Mo</span><span class="f">شهریور ۱۴۰۴</span></div><div>
 <h3><span class="e">Data And Business Analysis Intern</span><span class="f">کارآموز تحلیل داده و کسب‌وکار</span></h3>
 <ul class="badges"><li class="hl"><span class="e">Internship</span><span class="f">کارآموزی</span></li><li><span class="e">On-Site</span><span class="f">حضوری</span></li><li>Python</li><li>Machine Learning</li></ul>
-<p class="desc sm"><span class="e">Moved Into A More Specialized Role In The Later Stage Of The Internship, Analyzing User Feedback And Product Performance Through User Behavior.</span><span class="f">در مرحلهٔ پایانی دوره کارآموزی به نقشی تخصصی‌تری منتقل شدم و بازخورد کاربران و عملکرد محصول را بر اساس رفتار کاربر تحلیل می‌کردم.</span></p>
+<p class="desc sm"><span class="e">Moved Into A More Specialized Role In The Later Stage Of The Internship, Analyzing User Feedback And Product Performance Through User Behavior.</span><span class="f">در مرحله پایانی دوره کارآموزی به نقشی تخصصی‌تری منتقل شدم و بازخورد کاربران و عملکرد محصول را بر اساس رفتار کاربر تحلیل می‌کردم.</span></p>
 <ul class="pts"><li><span class="e">Found Common Patterns, Needs And Improvement Areas In User Feedback.</span><span class="f">شناسایی الگوها، نیازها و زمینه‌های بهبود در بازخورد کاربران.</span></li><li><span class="e">Evaluated Products Using Behavior And Engagement Data To Support Data-Driven Insights.</span><span class="f">ارزیابی محصولات با داده‌های رفتاری و تعاملی کاربر برای استفاده در تصمیم‌های داده‌محور.</span></li><li><span class="e">Contributed To Business Analysis And Research-Based Decision-Making.</span><span class="f">مشارکت در تحلیل کسب‌وکار و تصمیم‌گیری‌های مبتنی بر پژوهش.</span></li></ul></div></li>
 <li><div class="d"><span class="e">Jun 2025 – Sep 2025 · 4 Mos</span><span class="f">تیر ۱۴۰۴ – شهریور ۱۴۰۴</span></div><div>
 <h3><span class="e">Digital Marketing Intern</span><span class="f">کارآموز دیجیتال مارکتینگ</span></h3>
 <ul class="badges"><li class="hl"><span class="e">Internship</span><span class="f">کارآموزی</span></li><li><span class="e">On-Site</span><span class="f">حضوری</span></li></ul>
-<p class="desc sm"><span class="e">Worked With A Cross-Functional Digital Marketing Team On Real Business Projects Across Several Marketing Disciplines.</span><span class="f">همکاری با تیم تخصصی در حوزه دیجیتال مارکتینگ روی پروژه‌های واقعی در حوزه‌های مختلف مارکتینگ.</span></p>
-<ul class="pts"><li><span class="e">Ran Competitor Research And Market Analysis To Support Content And Marketing.</span><span class="f">تحلیل رقبا و بازار برای پشتیبانی از محتوا و فعالیت‌های مارکتینگ.</span></li><li><span class="e">Researched, Wrote And Optimized SEO Blog Articles And Website Content.</span><span class="f">پژوهش، نگارش و بهینه‌سازی مقالات وبلاگ و محتوای وب‌سایت برای سئو.</span></li><li><span class="e">Supported Social Media, Video Production, Editing And Basic Graphic Design.</span><span class="f">پشتیبانی از شبکه‌های اجتماعی، تولید و تدوین ویدیو و طراحی گرافیک پایه.</span></li><li><span class="e">Explored Business And Marketing Analytics For Data-Driven Decisions.</span><span class="f">آشنایی با تحلیل داده‌های کسب‌وکار و بازاریابی برای تصمیم‌گیری داده‌محور.</span></li></ul></div></li>
+<p class="desc sm"><span class="e">Worked With A Cross-Functional Digital Marketing Team On Real Business Projects Across Several Marketing Disciplines.</span><span class="f">همکاری با تیمی تخصصی در حوزه دیجیتال مارکتینگ.</span></p>
+<ul class="pts"><li><span class="e">Ran Competitor Research And Market Analysis To Support Content And Marketing.</span><span class="f">تحلیل رقبا و بازار برای پشتیبانی از محتوا و فعالیت‌های مارکتینگ.</span></li><li><span class="e">Researched, Wrote And Optimized SEO Blog Articles And Website Content.</span><span class="f">پژوهش، نگارش و بهینه‌سازی مقالات وبلاگ و محتوای وب‌سایت‌ها برای سئو.</span></li><li><span class="e">Supported Social Media, Video Production, Editing And Basic Graphic Design.</span><span class="f">پشتیبانی از شبکه‌های اجتماعی محصولات با تولید، تدوین و طراحی گرافیکی محتوای بصری.</span></li><li><span class="e">Explored Business And Marketing Analytics For Data-Driven Decisions.</span><span class="f">آشنایی با تحلیل داده‌های کسب‌وکار و بازاریابی برای تصمیم‌گیری داده‌محور.</span></li></ul></div></li>
 </ul>
 </div>
 
 <div class="co">
-<h3><a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer">YouTube</a> <span class="mute sm"><span class="e">· Gaming Channel</span><span class="f">· کانال بازی</span></span></h3>
+<h3 class="org"><img class="lg" src="Assets/img/YouTube-Logo.png" alt="" width="40" height="40" loading="lazy" decoding="async"><a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer">YouTube</a> <span class="mute sm"><span class="e">· Gaming Channel</span><span class="f">· کانال حوزه ویدئو گیم</span></span></h3>
 <p class="mute sm"><span class="e">Tehran, Tehran Poviene, Iran · Contract · Remote · 1 Yr 8 Mos In Total</span><span class="f">تهران · قراردادی · دورکاری · مجموعاً ۱ سال و ۸ ماه</span></p>
 <ul class="tl">
 <li><div class="d"><span class="e">Mar 2022 – Aug 2023 · 1 Yr 6 Mos</span><span class="f">فروردین ۱۴۰۱ – شهریور ۱۴۰۲</span></div><div>
@@ -442,8 +481,8 @@ dialog{width:96vw;border-radius:14px}}
 <h2><span class="e">Education</span><span class="f">تحصیلات</span></h2>
 <div>
 <ul class="tl">
-<li><div class="d"><span class="e">Jan 2027 – Jan 2029</span><span class="f">بهمن ۱۴۰۵ – بهمن ۱۴۰۷</span></div><div><h3><span class="e">Associate Degree, Information Technology</span><span class="f">فوق دیپلم مهندسی فناوری اطلاعات</span></h3><p class="mute sm"><a href="https://shamsipour.tvu.ac.ir/" target="_blank" rel="noopener noreferrer"><span class="e">Shamsipour Technical And Vocational College</span><span class="f">دانشکده فنی و حرفه‌ای شمسی‌پور</span></a></p></div></li>
-<li><div class="d"><span class="e">Sep 2023 – Jun 2026</span><span class="f">مهر ۱۴۰۲ – خرداد ۱۴۰۵</span></div><div><h3><span class="e">High School Diploma, Network And Software</span><span class="f">دیپلم شبکه و نرم‌افزار</span></h3><p class="mute sm"><a href="https://amirkabirvtsch.ir/" target="_blank" rel="noopener noreferrer"><span class="e">Amirkabir Technical And Vocational School</span><span class="f">هنرستان فنی و حرفه‌ای امیرکبیر</span></a></p><span class="pill"><span class="e">Final-Year GPA: 19.99 / 20</span><span class="f">معدل سال آخر: ۱۹٫۹۹ از ۲۰</span></span></div></li>
+<li><div class="d"><span class="e">Jan 2027 – Jan 2029</span><span class="f">بهمن ۱۴۰۵ – بهمن ۱۴۰۷</span></div><div><h3><span class="e">Associate Degree, Information Technology</span><span class="f">فوق دیپلم مهندسی فناوری اطلاعات</span></h3><p class="mute sm inst"><img class="lg" src="Assets/img/Shamsipour-Logo.png" alt="" width="34" height="34" loading="lazy" decoding="async"><a href="https://shamsipour.tvu.ac.ir/" target="_blank" rel="noopener noreferrer"><span class="e">Shamsipour Technical And Vocational College</span><span class="f">دانشکده فنی و حرفه‌ای شمسی‌پور</span></a></p></div></li>
+<li><div class="d"><span class="e">Sep 2023 – Jun 2026</span><span class="f">مهر ۱۴۰۲ – خرداد ۱۴۰۵</span></div><div><h3><span class="e">High School Diploma, Network And Software</span><span class="f">دیپلم شبکه و نرم‌افزار</span></h3><p class="mute sm inst"><img class="lg" src="Assets/img/Amirkabir-Logo.png" alt="" width="34" height="34" loading="lazy" decoding="async"><a href="https://amirkabirvtsch.ir/" target="_blank" rel="noopener noreferrer"><span class="e">Amirkabir Technical And Vocational School</span><span class="f">هنرستان فنی و حرفه‌ای امیرکبیر</span></a></p><span class="pill"><span class="e">Final-Year GPA: 19.99 / 20</span><span class="f">معدل سال آخر: ۱۹٫۹۹ از ۲۰</span></span></div></li>
 </ul>
 <h3 class="ct"><span class="e">Courses And Training</span><span class="f">دوره‌ها و آموزش‌ها</span></h3>
 <ul class="chips"><li>CS50P · Harvard</li><li>Sololearn · Python, SQL, C, C++, C#</li><li>CanGrow 2 · Part School</li><li>Cro.Code.Ile 1 · Part School</li></ul>
@@ -469,9 +508,9 @@ dialog{width:96vw;border-radius:14px}}
 </div></section>
 
 <section class="s" id="contact"><div class="wrap g">
-<h2><span class="e">Contact</span><span class="f">تماس</span></h2>
+<h2><span class="e">Contact</span><span class="f">ارتباط با من</span></h2>
 <div>
-<p class="big"><span class="e">Let's Build Something Together.</span><span class="f">با من ارتباط بگیرید در:</span></p>
+<p class="big"><span class="e">Let's Build Something Together.</span><span class="f">با من ارتباط بگیرید.</span></p>
 <p class="mute sm tm"><span class="e">Tehran, Tehran Poviene, Iran - Time</span><span class="f">ساعت ایران، استان تهران، تهران</span> · <b id="lt" dir="ltr"></b></p>
 <div class="cta">
 <a class="btn" href="#contact" data-mail><span class="e">Email Me</span><span class="f">ایمیل بزنید!</span></a>
@@ -604,6 +643,31 @@ function legacy(){var t=document.createElement("textarea");t.value=EMAIL;t.setAt
 if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(EMAIL).then(ok,legacy)}else{legacy()}});
 [].forEach.call(document.querySelectorAll("[data-mail]"),function(a){a.addEventListener("click",function(e){e.preventDefault();
 $("contact").scrollIntoView({behavior:rm?"auto":"smooth"});if(fine){setTimeout(function(){$("fn").focus({preventScroll:true})},rm?0:700)}})});
+
+var IC={sk:['<path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/>','<ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v6c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 11v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6"/>','<rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M3 15h18M8 4v16M16 4v16"/>','<path d="M3 11v2a1 1 0 0 0 1 1h2l5 4V6L6 10H4a1 1 0 0 0-1 1zM15 9a4 4 0 0 1 0 6M18 6.5a8 8 0 0 1 0 11"/>','<circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6M16 5a3 3 0 0 1 0 6M18 14c2 .6 3.5 2.6 3.5 5"/>','<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/>'],
+sv:['<path d="m4 17 6-5-6-5M12 19h8"/>','<rect x="3" y="5" width="18" height="14" rx="3"/><path d="m10 9 5 3-5 3z"/>','<rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/>']};
+var SV=[["Python","Pandas","Scikit-Learn"],["Premiere Pro","After Effects","Color Grading"],["WordPress","PHP","HTML","CSS"]];
+function svg(p){return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+p+'</svg>'}
+function icon(c,p){var s=document.createElement("span");s.className="ic";s.innerHTML=svg(p||"");c.insertBefore(s,c.firstChild)}
+var skc=[].slice.call(document.querySelectorAll(".sk>div")),svc=[].slice.call(document.querySelectorAll(".sv>div"));
+skc.forEach(function(c,i){c.classList.add("sc");icon(c,IC.sk[i])});
+svc.forEach(function(c,i){c.classList.add("sc");icon(c,IC.sv[i]);
+var u=document.createElement("ul");u.className="chips";(SV[i]||[]).forEach(function(t){var li=document.createElement("li");li.textContent=t;u.appendChild(li)});c.appendChild(u);
+var a=document.createElement("a");a.className="go";a.href="#contact";a.innerHTML='<span class="e">Start A Conversation</span><span class="f">شروع گفتگو</span>'+svg('<path d="M5 12h14M13 6l6 6-6 6"/>');c.appendChild(a);
+a.addEventListener("click",function(e){e.preventDefault();var t=c.querySelector("h3"),j=$("fj"),sp=t&&t.querySelector(h.lang==="fa"?".f":".e");if(j&&sp&&!j.value)j.value=sp.textContent;
+$("contact").scrollIntoView({behavior:rm?"auto":"smooth"});if(fine){setTimeout(function(){$("fn").focus({preventScroll:true})},rm?0:700)}})});
+var sk=document.querySelector(".sk");
+if(sk&&skc.length){var wr=document.createElement("div"),bar=document.createElement("div"),bs=[];bar.className="flt";bar.setAttribute("role","group");
+function mk(html){var b=document.createElement("button");b.type="button";b.innerHTML=html;bar.appendChild(b);bs.push(b)}
+mk('<span class="e">All</span><span class="f">همه</span>');skc.forEach(function(c){mk(c.querySelector("h3").innerHTML)});
+bs.forEach(function(b,bi){b.setAttribute("aria-pressed",bi===0);b.addEventListener("click",function(){bs.forEach(function(x){x.setAttribute("aria-pressed",x===b)});
+skc.forEach(function(c,ci){var on=bi===0||bi===ci+1;c.classList.toggle("off",!on);if(on&&!rm){c.classList.remove("pop");void c.offsetWidth;c.classList.add("pop")}})})});
+sk.parentNode.insertBefore(wr,sk);wr.appendChild(bar);wr.appendChild(sk)}
+if(fine&&!rm){skc.concat(svc).forEach(function(c){c.addEventListener("pointermove",function(e){var r=c.getBoundingClientRect(),x=e.clientX-r.left,y=e.clientY-r.top;
+c.style.setProperty("--cx",x+"px");c.style.setProperty("--cy",y+"px");c.style.setProperty("--ry",((x/r.width-.5)*6).toFixed(2)+"deg");c.style.setProperty("--rx",((.5-y/r.height)*6).toFixed(2)+"deg")});
+c.addEventListener("pointerleave",function(){c.style.setProperty("--rx","0deg");c.style.setProperty("--ry","0deg")})})}
+[].forEach.call(document.querySelectorAll(".lg"),function(im){function hide(){im.hidden=true}im.addEventListener("error",hide);if(im.complete&&im.naturalWidth===0&&im.getAttribute("loading")!=="lazy")hide()});
+setInterval(clock,30000);
 var IO=window.IntersectionObserver||function(cb){this.observe=function(el){setTimeout(function(){cb([{isIntersecting:true,target:el}])},0)};this.unobserve=function(){}};
 var io=new IO(function(es){es.forEach(function(e){if(!e.isIntersecting)return;
 var el=e.target;el.classList.add("in");if(el.classList.contains("rv"))setTimeout(function(){el.classList.remove("rv","in")},700);if(e.target.dataset.n&&!e.target.done){count(e.target)}io.unobserve(e.target)})},{threshold:.15});
@@ -669,7 +733,7 @@ var rz;addEventListener("resize",function(){clearTimeout(rz);rz=setTimeout(funct
 if(!rm){addEventListener("pointermove",function(e){pt.x=e.clientX;pt.y=e.clientY;pt.on=1;bgEl.style.setProperty("--px",((e.clientX/W-.5)*2).toFixed(3));bgEl.style.setProperty("--py",((e.clientY/H-.5)*2).toFixed(3))},{passive:true});
 addEventListener("pointerup",function(e){if(e.pointerType!=="mouse")pt.on=0});addEventListener("pointercancel",function(){pt.on=0});
 document.addEventListener("mouseleave",function(){pt.on=0});
-addEventListener("pointerdown",function(e){pt.x=e.clientX;pt.y=e.clientY;burst(e.clientX,e.clientY)},{passive:true})}
+var spk=matchMedia("(hover:hover) and (pointer:fine) and (min-width:1024px)");addEventListener("pointerdown",function(e){pt.x=e.clientX;pt.y=e.clientY;if(spk.matches&&e.pointerType==="mouse")burst(e.clientX,e.clientY)},{passive:true})}
 set(s,false);
 gate.hidden=false;h.classList.add("gate");lock(true);
 try{size();frame()}catch(e){}
